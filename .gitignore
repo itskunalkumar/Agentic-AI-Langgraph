@@ -1,2 +1,10 @@
-ai-env
+ai-env/
 .env
+__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+Langgraph - Chatbot/style.css
+Langgraph - Chatbot/workspace_ui.py
+Langgraph - Chatbot/download.svg

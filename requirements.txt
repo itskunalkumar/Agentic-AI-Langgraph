@@ -36,3 +36,8 @@ langchain-ollama
 langchain-text-splitters
 langchain-community
 langchain-experimental
+
+#Streamlit
+streamlit
+
+#Langgraph-SQLite
